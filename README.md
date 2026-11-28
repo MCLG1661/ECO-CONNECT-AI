@@ -11,7 +11,7 @@
 ![ESG](https://img.shields.io/badge/ESG-Sustainability-00A86B)
 ![Status](https://img.shields.io/badge/Status-Prototype-orange)
 
-## English overview
+## English Overview
 
 A B2B sustainability prototype for exploring ESG indicators through a dashboard. The project demonstrates how data visualization and product design can support the interpretation of environmental and sustainability information.
 
