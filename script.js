@@ -532,6 +532,14 @@ document.addEventListener("DOMContentLoaded", () => {
         );
 
 
+    let modalTrigger = null;
+
+    function dismissFeatureModal() {
+        modal.classList.remove("active");
+        modalTrigger?.focus();
+        modalTrigger = null;
+    }
+
     const featureDetails = {
 
         dashboard: {
@@ -726,9 +734,9 @@ document.addEventListener("DOMContentLoaded", () => {
                         details.content;
 
 
-                    modal.classList.add(
-                        "active"
-                    );
+                    modalTrigger = button;
+                    modal.classList.add("active");
+                    closeModal?.focus();
 
                 }
             );
@@ -736,39 +744,21 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
 
-    if (closeModal && modal) {
-
-        closeModal.addEventListener(
-            "click",
-            () => {
-
-                modal.classList.remove(
-                    "active"
-                );
-
-            }
-        );
-
-    }
-
-
     if (modal) {
+        closeModal?.addEventListener("click", dismissFeatureModal);
 
-        window.addEventListener(
-            "click",
-            (event) => {
-
-                if (event.target === modal) {
-
-                    modal.classList.remove(
-                        "active"
-                    );
-
-                }
-
+        modal.addEventListener("click", (event) => {
+            if (event.target === modal) {
+                dismissFeatureModal();
             }
-        );
+        });
 
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape" && modal.classList.contains("active")) {
+                event.preventDefault();
+                dismissFeatureModal();
+            }
+        });
     }
 
 
