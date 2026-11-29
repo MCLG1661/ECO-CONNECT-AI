@@ -568,20 +568,12 @@ E-mail
     ↓
 Empresa
     ↓
-Porte
-    ↓
 Solicitação
 ```
 
 Existe um backend experimental em Node.js/Express com endpoint para receber uma solicitação de demonstração em ambientes compatíveis.
 
-No deploy estático atual, caso o backend não esteja disponível, a aplicação informa explicitamente que:
-
-```text
-Nenhum dado foi enviado
-```
-
-em vez de apresentar uma confirmação falsa de processamento.
+Quando a aplicação não consegue confirmar a resposta do backend, o botão mostra **Envio não confirmado** e um aviso orienta a verificar a disponibilidade do backend.
 
 ---
 
