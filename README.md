@@ -2,14 +2,14 @@
 
 > Protótipo B2B para visualização, acompanhamento e exploração de indicadores ESG, conectando sustentabilidade, dados, tecnologia e Product Thinking.
 
-![HTML5](https://img.shields.io/badge/HTML5-Frontend-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Responsive-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
-![Chart.js](https://img.shields.io/badge/Chart.js-Data%20Visualization-FF6384?logo=chartdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-Backend%20Prototype-339933?logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-API%20Prototype-000000?logo=express&logoColor=white)
-![ESG](https://img.shields.io/badge/ESG-Sustainability-00A86B)
-![Status](https://img.shields.io/badge/Status-Prototype-orange)
+![HTML5](docs/badges/badge-0bc2c10450e131229b3b.svg)
+![CSS3](docs/badges/badge-9ad50b3e5687fcfbd8de.svg)
+![JavaScript](docs/badges/badge-a381f99f44a9982c87bc.svg)
+![Chart.js](docs/badges/badge-cd7024c53406fdc9ef27.svg)
+![Node.js](docs/badges/badge-7a713f8b1cfb73115627.svg)
+![Express](docs/badges/badge-c45c3f938dc2ffbcfb60.svg)
+![ESG](docs/badges/badge-4e12a04e8ef391be5bf3.svg)
+![Status](docs/badges/badge-1480d839757d9f6a5dec.svg)
 
 ## English Overview
 
